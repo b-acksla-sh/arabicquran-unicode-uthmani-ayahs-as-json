@@ -1,0 +1,3 @@
+[submodule "qcf4dataset"]
+	path = qcf4dataset
+	url = https://github.com/MohamadHajjRabee/quran-qcf4
