@@ -1,6 +1,6 @@
 ### about
 
-This repository restructures the page data from [`MohamadHajjRabee/quran-qcf4`](https://github.com/MohamadHajjRabee/quran-qcf4) into a simpler, ayah-oriented JSON format.
+This repository restructures the data from [`MohamadHajjRabee/quran-qcf4`](https://github.com/MohamadHajjRabee/quran-qcf4) into a simpler, ayah-oriented JSON format.
 
 The upstream dataset represents each Mushaf page as lines containing individual word and ayah-ending glyphs. This repository groups those words by ayah and provides:
 
