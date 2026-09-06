@@ -1,3 +1,7 @@
 # macOS AppleDouble sidecars
 ._*
 .DS_Store
+
+# Markdown: ignore new files, except files already tracked
+*.md
+!README.md
